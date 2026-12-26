@@ -1,112 +1,111 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "hot_topics": [
   {
    "keyword": "实验",
-   "count": 188,
-   "heat": 11312
-  },
-  {
-   "keyword": "四六级",
-   "count": 119,
-   "heat": 25279
+   "count": 180,
+   "heat": 10405
   },
   {
    "keyword": "电动车",
    "count": 71,
-   "heat": 8606
+   "heat": 9577
   },
   {
    "keyword": "C语言",
-   "count": 51,
-   "heat": 3799
+   "count": 49,
+   "heat": 3286
+  },
+  {
+   "keyword": "四六级",
+   "count": 47,
+   "heat": 10579
   },
   {
    "keyword": "教材",
-   "count": 37,
-   "heat": 2624
+   "count": 39,
+   "heat": 2913
   },
   {
    "keyword": "编程",
-   "count": 34,
-   "heat": 3596
+   "count": 36,
+   "heat": 4537
   },
   {
    "keyword": "竞赛",
-   "count": 30,
-   "heat": 3539
+   "count": 29,
+   "heat": 3134
   },
   {
    "keyword": "保研",
    "count": 26,
-   "heat": 4630
+   "heat": 5381
   },
   {
    "keyword": "SRTP",
-   "count": 21,
-   "heat": 1735
+   "count": 20,
+   "heat": 1623
   },
   {
    "keyword": "实验室",
    "count": 17,
-   "heat": 1235
+   "heat": 1130
   },
   {
    "keyword": "实习",
-   "count": 16,
-   "heat": 2098
-  },
-  {
-   "keyword": "二手电脑",
-   "count": 15,
-   "heat": 900
+   "count": 13,
+   "heat": 1547
   },
   {
    "keyword": "社团",
-   "count": 13,
-   "heat": 1665
+   "count": 12,
+   "heat": 1737
+  },
+  {
+   "keyword": "二手电脑",
+   "count": 12,
+   "heat": 699
   },
   {
    "keyword": "兼职",
    "count": 8,
-   "heat": 1293
+   "heat": 1128
   }
  ],
  "rising_topics": [
   {
    "keyword": "C语言",
-   "count": 51,
-   "avg_7d": 24.3,
-   "rate": 2.1
+   "count": 49,
+   "avg_7d": 29.1,
+   "rate": 1.68
   },
   {
    "keyword": "编程",
-   "count": 34,
-   "avg_7d": 19.7,
-   "rate": 1.72
-  },
-  {
-   "keyword": "兼职",
-   "count": 8,
-   "avg_7d": 4.9,
-   "rate": 1.65
+   "count": 36,
+   "avg_7d": 22.1,
+   "rate": 1.63
   }
  ],
  "new_topics": [],
  "sustained_topics": [
   {
+   "keyword": "兼职",
+   "count": 8,
+   "days_on": 5
+  },
+  {
+   "keyword": "竞赛",
+   "count": 29,
+   "days_on": 5
+  },
+  {
+   "keyword": "保研",
+   "count": 26,
+   "days_on": 5
+  },
+  {
    "keyword": "实验",
-   "count": 188,
-   "days_on": 5
-  },
-  {
-   "keyword": "编程",
-   "count": 34,
-   "days_on": 5
-  },
-  {
-   "keyword": "C语言",
-   "count": 51,
+   "count": 180,
    "days_on": 5
   },
   {
@@ -115,27 +114,28 @@
    "days_on": 5
   },
   {
+   "keyword": "社团",
+   "count": 12,
+   "days_on": 5
+  },
+  {
    "keyword": "教材",
-   "count": 37,
+   "count": 39,
    "days_on": 5
   },
   {
-   "keyword": "实验室",
-   "count": 17,
-   "days_on": 5
-  },
-  {
-   "keyword": "实习",
-   "count": 16,
-   "days_on": 5
-  },
-  {
-   "keyword": "兼职",
-   "count": 8,
+   "keyword": "编程",
+   "count": 36,
    "days_on": 5
   }
  ],
- "declining_topics": [],
+ "declining_topics": [
+  {
+   "keyword": "四六级",
+   "count": 47,
+   "avg_7d": 152.3
+  }
+ ],
  "monthly_trends": [
   {
    "month": "2026-08",
@@ -455,69 +455,69 @@
   },
   {
    "month": "2026-12",
-   "total": 99746,
+   "total": 106550,
    "top_keywords": [
     {
      "keyword": "实验",
-     "count": 3497
+     "count": 3677
     },
     {
      "keyword": "四六级",
-     "count": 2898
+     "count": 2945
     },
     {
      "keyword": "电动车",
-     "count": 1666
+     "count": 1737
     },
     {
      "keyword": "SRTP",
-     "count": 1357
+     "count": 1377
     },
     {
      "keyword": "保研",
-     "count": 1075
+     "count": 1101
     },
     {
      "keyword": "竞赛",
-     "count": 1031
+     "count": 1060
     },
     {
      "keyword": "C语言",
-     "count": 590
+     "count": 639
     },
     {
      "keyword": "教材",
-     "count": 555
+     "count": 594
     },
     {
      "keyword": "实验室",
-     "count": 482
+     "count": 499
     },
     {
      "keyword": "实习",
-     "count": 464
+     "count": 477
     }
    ],
    "top_cates": [
     {
      "cate": "打听求助",
-     "count": 72618
+     "count": 77980
     },
     {
      "cate": "校园趣事",
-     "count": 12362
+     "count": 13001
     },
     {
      "cate": "二手闲置",
-     "count": 11322
+     "count": 11971
     },
     {
      "cate": "恋爱交友",
-     "count": 3412
+     "count": 3563
     },
     {
      "cate": "兼职招聘",
-     "count": 30
+     "count": 33
     },
     {
      "cate": "校园招聘",
@@ -525,31 +525,31 @@
     }
    ],
    "types": {
-    "transaction": 25938,
-    "chat": 1090,
-    "other": 32844,
-    "help": 30561,
-    "info": 2743,
-    "opportunity": 6570
+    "transaction": 27907,
+    "chat": 1128,
+    "other": 34691,
+    "help": 32969,
+    "info": 2916,
+    "opportunity": 6939
    }
   }
  ],
  "type_stats": [
   {
    "type": "help",
-   "count": 2458
+   "count": 2408
   },
   {
    "type": "transaction",
-   "count": 2016
+   "count": 1969
   },
   {
    "type": "other",
-   "count": 1881
+   "count": 1847
   },
   {
    "type": "opportunity",
-   "count": 373
+   "count": 369
   },
   {
    "type": "info",
@@ -557,7 +557,7 @@
   },
   {
    "type": "chat",
-   "count": 41
+   "count": 38
   }
  ]
 }
