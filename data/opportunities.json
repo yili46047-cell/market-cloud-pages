@@ -12,18 +12,6 @@
   "low_exposure": true
  },
  {
-  "thread_id": "2225438347",
-  "title": "【腾讯混元 AI Infra 28届实习",
-  "url": "",
-  "cate_name": "校园招聘",
-  "nickname": "Murmure",
-  "p_time": "1798613363",
-  "opportunity_type": "科研招募",
-  "deadline": "截止：时间】招满即止",
-  "heat": 697,
-  "low_exposure": false
- },
- {
   "thread_id": "2217407867",
   "title": "清华大学高飞飞教授团队科研项目招募",
   "url": "",
@@ -33,6 +21,18 @@
   "opportunity_type": "科研招募",
   "deadline": null,
   "heat": 141,
+  "low_exposure": false
+ },
+ {
+  "thread_id": "2225438347",
+  "title": "【腾讯混元 AI Infra 28届实习",
+  "url": "",
+  "cate_name": "校园招聘",
+  "nickname": "Murmure",
+  "p_time": "1798613363",
+  "opportunity_type": "科研招募",
+  "deadline": "截止：时间】招满即止",
+  "heat": 682,
   "low_exposure": false
  },
  {
@@ -48,18 +48,6 @@
   "low_exposure": false
  },
  {
-  "thread_id": "2225791227",
-  "title": "算竞要怎么找队友",
-  "url": "",
-  "cate_name": "打听求助",
-  "nickname": "belladonna",
-  "p_time": "1798639770",
-  "opportunity_type": "竞赛组队",
-  "deadline": null,
-  "heat": 87,
-  "low_exposure": true
- },
- {
   "thread_id": "2220768929",
   "title": "寒假社会实践找队友",
   "url": "",
@@ -69,6 +57,18 @@
   "opportunity_type": "竞赛组队",
   "deadline": null,
   "heat": 54,
+  "low_exposure": true
+ },
+ {
+  "thread_id": "2225791227",
+  "title": "算竞要怎么找队友",
+  "url": "",
+  "cate_name": "打听求助",
+  "nickname": "belladonna",
+  "p_time": "1798639770",
+  "opportunity_type": "竞赛组队",
+  "deadline": null,
+  "heat": 72,
   "low_exposure": true
  },
  {
@@ -82,18 +82,6 @@
   "deadline": null,
   "heat": 51,
   "low_exposure": true
- },
- {
-  "thread_id": "2216998304",
-  "title": "社会实践招募",
-  "url": "",
-  "cate_name": "打听求助",
-  "nickname": "***",
-  "p_time": "1797588252",
-  "opportunity_type": "科研招募",
-  "deadline": null,
-  "heat": 323,
-  "low_exposure": false
  },
  {
   "thread_id": "2218761996",
@@ -144,18 +132,6 @@
   "low_exposure": true
  },
  {
-  "thread_id": "2225237740",
-  "title": "计算机等级考试报名",
-  "url": "",
-  "cate_name": "打听求助",
-  "nickname": "集友_7he5sA3",
-  "p_time": "1798598872",
-  "opportunity_type": "讲座活动",
-  "deadline": null,
-  "heat": 80,
-  "low_exposure": true
- },
- {
   "thread_id": "2219127440",
   "title": "社会实践",
   "url": "",
@@ -177,6 +153,30 @@
   "opportunity_type": "竞赛组队",
   "deadline": null,
   "heat": 66,
+  "low_exposure": true
+ },
+ {
+  "thread_id": "2224514599",
+  "title": "我们即将把 2026 走到了最后一天",
+  "url": "",
+  "cate_name": "校园趣事",
+  "nickname": "寝室聊天王",
+  "p_time": "1798517591",
+  "opportunity_type": "讲座活动",
+  "deadline": null,
+  "heat": 183,
+  "low_exposure": false
+ },
+ {
+  "thread_id": "2225237740",
+  "title": "计算机等级考试报名",
+  "url": "",
+  "cate_name": "打听求助",
+  "nickname": "集友_7he5sA3",
+  "p_time": "1798598872",
+  "opportunity_type": "讲座活动",
+  "deadline": null,
+  "heat": 80,
   "low_exposure": true
  }
 ]
